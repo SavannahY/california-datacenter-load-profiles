@@ -1,0 +1,4 @@
+NodeELEC,NodeGAS,DatacenterID,TechnologyType,PrimeMover,ExistingUnits,UnitSize,MaxNewAnnual,MaxNewTotal,Pmin,Pmax,RampDown,RampUp,MinUp,MinDown,ElectricityDemand,GasDemand,ServiceLoadProfileID,GridLoadProfileID,GasLoadProfileID,EconomicLifetime,Lifetime,InstallYear,ForcedRetirement,Enabled,InputStatus
+countyX,countyX,DC_GRID_countyX,Datacenter grid supply,Grid,0,500,1,1,1,1,0,0,8760,0,1,0,flat_500mw,flat_500mw,zero_gas,30,30,2025,2055,1,READY_AFTER_COUNTY_REPLACEMENT
+countyX,countyX,DC_SB_countyX,Datacenter BTM solar+battery,BTM-solarbattery_countyX,0,500,1,1,1,1,0,0,8760,0,,0,flat_500mw,BTM-solarbattery_countyX_grid_TBD,zero_gas,20,20,2025,2045,0,BTM_8760_GRID_PROFILE_AND_CAPEX_REQUIRED
+countyX,countyX,DC_GAS_countyX,Datacenter BTM gas,BTM-gas_countyX,0,500,1,1,1,1,0,0,8760,0,,,flat_500mw,BTM-gas_countyX_grid_TBD,BTM-gas_countyX_gas_TBD,20,20,2025,2045,0,PRIME_MOVER_EFFICIENCY_PROFILE_AND_COST_REQUIRED

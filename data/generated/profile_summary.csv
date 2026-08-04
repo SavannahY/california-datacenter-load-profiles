@@ -1,0 +1,4 @@
+profile_id,capacity_basis,peak_mw,mean_mw,minimum_mw,load_factor_mean_over_peak,annual_energy_mwh,annual_energy_twh,provenance
+flat_500mw,500 MW actual modeled load,500.000000,500.000000,500.000000,1.000000000,4380000.000000,4.380000000,Synthetic screening profile; advisor-requested flat baseload
+custom_500mw_peak_lf90,500 MW peak actual modeled load,500.000000,450.000000,325.000000,0.900000000,3942000.000000,3.942000000,Synthetic deterministic profile; documented in README
+cec_500mw_request_67pct,500 MW requested service capacity,335.000000,335.000000,335.000000,1.000000000,2934600.000000,2.934600000,Derived scenario using CEC 67% request-utilization assumption; not an observed hourly series

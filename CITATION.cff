@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these synthetic data-center load profiles, please cite this repository and the underlying public sources listed in the README."
+title: "California Data Center Load Profiles"
+type: dataset
+authors:
+  - family-names: "Yang"
+    given-names: "Savannah"
+year: 2026
+license: MIT
+repository-code: "https://github.com/SavannahY/california-datacenter-load-profiles"
